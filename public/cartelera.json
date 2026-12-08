@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T04:12:32.929Z",
+  "updatedAt": "2026-12-08T22:13:07.333Z",
   "theaters": [
     {
       "id": "cm-angamos",
@@ -9,19 +9,18 @@
       "dates": {
         "2026-12-08": [
           {
-            "title": "OLAYA",
+            "title": "SAGRADO CORAZON SU REINO NO TENDRA FIN",
             "genre": "",
-            "duration": "1h 44min",
-            "rating": "M14",
-            "poster": "https://cdn.cinemark-peru.com/content/posters/HO00010034.jpg",
+            "duration": "1h 35min",
+            "rating": "APT",
+            "poster": "https://cdn.cinemark-peru.com/content/posters/HO00010236.jpg",
             "groups": [
               {
-                "label": "2D, ESPAÑOL",
-                "language": "ESPAÑOL",
+                "label": "2D, DOBLADA",
+                "language": "DOBLADA",
                 "times": [
-                  "14:00",
-                  "18:10",
-                  "20:40"
+                  "17:20",
+                  "19:40"
                 ]
               }
             ]
@@ -37,80 +36,8 @@
                 "label": "2D, DBOX, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "14:10",
                   "17:30",
                   "20:50"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "PUEDES VERLO TODO",
-            "genre": "",
-            "duration": "2h 54min",
-            "rating": "M14",
-            "poster": "https://cdn.cinemark-peru.com/content/posters/HO00010158.jpg",
-            "groups": [
-              {
-                "label": "2D, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "14:30",
-                  "17:00",
-                  "20:30",
-                  "22:20"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "NOCHE SIN PAZ 2",
-            "genre": "",
-            "duration": "1h 50min",
-            "rating": "M14",
-            "poster": "https://cdn.cinemark-peru.com/content/posters/HO00010030.jpg",
-            "groups": [
-              {
-                "label": "2D, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "14:40",
-                  "20:20"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "COQUITO: LA PELICULA",
-            "genre": "",
-            "duration": "1h 25min",
-            "rating": "APT",
-            "poster": "https://cdn.cinemark-peru.com/content/posters/HO00009738.jpg",
-            "groups": [
-              {
-                "label": "2D, ESPAÑOL",
-                "language": "ESPAÑOL",
-                "times": [
-                  "15:00",
-                  "19:50"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "SAGRADO CORAZON SU REINO NO TENDRA FIN",
-            "genre": "",
-            "duration": "1h 35min",
-            "rating": "APT",
-            "poster": "https://cdn.cinemark-peru.com/content/posters/HO00010236.jpg",
-            "groups": [
-              {
-                "label": "2D, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "15:10",
-                  "17:20",
-                  "19:40"
                 ]
               }
             ]
@@ -126,59 +53,24 @@
                 "label": "2D, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "15:40",
                   "18:00"
                 ]
               }
             ]
           },
           {
-            "title": "SPIDER-MAN: UN [NUEVO] NUEVO DÍA",
+            "title": "OLAYA",
             "genre": "",
-            "duration": "2h 35min",
-            "rating": "APT",
-            "poster": "https://cdn.cinemark-peru.com/content/posters/HO00010226.jpg",
-            "groups": [
-              {
-                "label": "2D, XD, DBOX, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "16:10",
-                  "19:30",
-                  "22:50"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "EL GATO CON SOMBRERO",
-            "genre": "",
-            "duration": "1h 54min",
-            "rating": "APT",
-            "poster": "https://cdn.cinemark-peru.com/content/posters/HO00009912.jpg",
-            "groups": [
-              {
-                "label": "2D, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "16:30"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "LA NUEVA FOCKER",
-            "genre": "",
-            "duration": "1h 45min",
+            "duration": "1h 44min",
             "rating": "M14",
-            "poster": "https://cdn.cinemark-peru.com/content/posters/HO00010029.jpg",
+            "poster": "https://cdn.cinemark-peru.com/content/posters/HO00010034.jpg",
             "groups": [
               {
-                "label": "2D, DOBLADA",
-                "language": "DOBLADA",
+                "label": "2D, ESPAÑOL",
+                "language": "ESPAÑOL",
                 "times": [
-                  "17:10",
-                  "22:45"
+                  "18:10",
+                  "20:40"
                 ]
               }
             ]
@@ -201,6 +93,72 @@
             ]
           },
           {
+            "title": "SPIDER-MAN: UN [NUEVO] NUEVO DÍA",
+            "genre": "",
+            "duration": "2h 35min",
+            "rating": "APT",
+            "poster": "https://cdn.cinemark-peru.com/content/posters/HO00010218.jpg",
+            "groups": [
+              {
+                "label": "2D, XD, DBOX, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "19:30",
+                  "22:50"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "COQUITO: LA PELICULA",
+            "genre": "",
+            "duration": "1h 25min",
+            "rating": "APT",
+            "poster": "https://cdn.cinemark-peru.com/content/posters/HO00009738.jpg",
+            "groups": [
+              {
+                "label": "2D, ESPAÑOL",
+                "language": "ESPAÑOL",
+                "times": [
+                  "19:50"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "NOCHE SIN PAZ 2",
+            "genre": "",
+            "duration": "1h 50min",
+            "rating": "M14",
+            "poster": "https://cdn.cinemark-peru.com/content/posters/HO00010030.jpg",
+            "groups": [
+              {
+                "label": "2D, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "20:20"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "PUEDES VERLO TODO",
+            "genre": "",
+            "duration": "2h 54min",
+            "rating": "M14",
+            "poster": "https://cdn.cinemark-peru.com/content/posters/HO00010158.jpg",
+            "groups": [
+              {
+                "label": "2D, SUBTITULADA",
+                "language": "SUBTITULADA",
+                "times": [
+                  "20:30",
+                  "22:20"
+                ]
+              }
+            ]
+          },
+          {
             "title": "LA GRAN SANGRE: OJO X OJO",
             "genre": "",
             "duration": "2h 6min",
@@ -212,6 +170,22 @@
                 "language": "ESPAÑOL",
                 "times": [
                   "21:50"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "LA NUEVA FOCKER",
+            "genre": "",
+            "duration": "1h 45min",
+            "rating": "M14",
+            "poster": "https://cdn.cinemark-peru.com/content/posters/HO00010029.jpg",
+            "groups": [
+              {
+                "label": "2D, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "22:45"
                 ]
               }
             ]
@@ -363,7 +337,7 @@
             "genre": "",
             "duration": "2h 35min",
             "rating": "APT",
-            "poster": "https://cdn.cinemark-peru.com/content/posters/HO00010226.jpg",
+            "poster": "https://cdn.cinemark-peru.com/content/posters/HO00010218.jpg",
             "groups": [
               {
                 "label": "2D, XD, DBOX, DOBLADA",
@@ -771,24 +745,6 @@
       "name": "CP Alcázar",
       "url": "https://www.cineplanet.com.pe/cines/alcazar",
       "dates": {
-        "2026-12-07": [
-          {
-            "title": "Olaya",
-            "genre": "Drama",
-            "duration": "1h 44min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003100?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "22:20"
-                ]
-              }
-            ]
-          }
-        ],
         "2026-12-08": [
           {
             "title": "Ellas",
@@ -839,38 +795,6 @@
             ]
           },
           {
-            "title": "JOSEPHINE: FRAGMENTOS DE UN CRIMEN",
-            "genre": "Drama",
-            "duration": "2h 2min",
-            "rating": "+14 DNI",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003168?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "15:30"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "La Gran Sangre: Ojo x Ojo",
-            "genre": "Acción",
-            "duration": "2h 6min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003061?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "15:20"
-                ]
-              }
-            ]
-          },
-          {
             "title": "La Nueva Focker",
             "genre": "Comedia",
             "duration": "1h 46min",
@@ -881,7 +805,6 @@
                 "label": "2D, REGULAR, SUBTITULADA",
                 "language": "SUBTITULADA",
                 "times": [
-                  "14:50",
                   "17:10",
                   "19:30",
                   "21:50"
@@ -900,7 +823,6 @@
                 "label": "2D, REGULAR, SUBTITULADA",
                 "language": "SUBTITULADA",
                 "times": [
-                  "15:50",
                   "18:00",
                   "19:00",
                   "21:10",
@@ -954,7 +876,6 @@
                 "label": "2D, REGULAR, SUBTITULADA",
                 "language": "SUBTITULADA",
                 "times": [
-                  "14:00",
                   "17:30",
                   "21:00"
                 ]
@@ -972,7 +893,6 @@
                 "label": "2D, REGULAR, SUBTITULADA",
                 "language": "SUBTITULADA",
                 "times": [
-                  "15:40",
                   "18:50",
                   "22:00"
                 ]
@@ -990,7 +910,6 @@
                 "label": "2D, REGULAR, SUBTITULADA",
                 "language": "SUBTITULADA",
                 "times": [
-                  "15:00",
                   "20:30"
                 ]
               }
@@ -1327,6 +1246,72 @@
               }
             ]
           }
+        ],
+        "2026-12-17": [
+          {
+            "title": "Avengers: Doomsday",
+            "genre": "Acción",
+            "duration": "2h 30min",
+            "rating": "APT",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002984?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, SUBTITULADA",
+                "language": "SUBTITULADA",
+                "times": [
+                  "11:00",
+                  "12:30",
+                  "13:00",
+                  "13:30",
+                  "14:00",
+                  "14:20",
+                  "15:50",
+                  "16:20",
+                  "16:50",
+                  "17:20",
+                  "17:40",
+                  "19:10",
+                  "19:40",
+                  "20:10",
+                  "20:40",
+                  "21:00",
+                  "22:30"
+                ]
+              },
+              {
+                "label": "3D, REGULAR, SUBTITULADA",
+                "language": "SUBTITULADA",
+                "times": [
+                  "11:30",
+                  "12:00",
+                  "14:50",
+                  "15:20",
+                  "18:10",
+                  "18:40",
+                  "21:30",
+                  "22:00"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Duna Parte Tres",
+            "genre": "Fantasía",
+            "duration": "2h 30min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003090?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, SUBTITULADA",
+                "language": "SUBTITULADA",
+                "times": [
+                  "14:40",
+                  "18:00",
+                  "21:20"
+                ]
+              }
+            ]
+          }
         ]
       }
     },
@@ -1336,56 +1321,6 @@
       "name": "CP Primavera",
       "url": "https://www.cineplanet.com.pe/cines/primavera",
       "dates": {
-        "2026-12-07": [
-          {
-            "title": "La Caja del Demonio",
-            "genre": "Terror",
-            "duration": "1h 45min",
-            "rating": "+18",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003142?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "22:35"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Olaya",
-            "genre": "Drama",
-            "duration": "1h 44min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003100?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "22:20"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Spider man Un nuevo nuevo dia",
-            "genre": "Acción",
-            "duration": "2h 35min",
-            "rating": "APT",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003188?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "22:30"
-                ]
-              }
-            ]
-          }
-        ],
         "2026-12-08": [
           {
             "title": "Coquito: La Película",
@@ -1398,7 +1333,6 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "14:20",
                   "18:10"
                 ]
               }
@@ -1431,7 +1365,6 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "14:00",
                   "16:30"
                 ]
               }
@@ -1449,22 +1382,6 @@
                 "language": "SUBTITULADA",
                 "times": [
                   "19:00"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Hechizo: Bienvenidos a Hexe",
-            "genre": "Animación",
-            "duration": "1h 49min",
-            "rating": "APT",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002982?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "15:50"
                 ]
               }
             ]
@@ -1512,7 +1429,6 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "14:50",
                   "17:10",
                   "19:30",
                   "21:55"
@@ -1531,8 +1447,6 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "14:40",
-                  "15:40",
                   "17:50",
                   "18:50",
                   "21:00",
@@ -1560,22 +1474,6 @@
             ]
           },
           {
-            "title": "ONE PIECE Doble Aventura",
-            "genre": "Anime",
-            "duration": "2h 5min",
-            "rating": "APT",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003164?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "16:00"
-                ]
-              }
-            ]
-          },
-          {
             "title": "Olaya",
             "genre": "Drama",
             "duration": "1h 44min",
@@ -1586,26 +1484,9 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "15:20",
                   "17:40",
                   "20:00",
                   "22:20"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Shaun el Cordero: El Monstruo de Mossy Bottom",
-            "genre": "Animación",
-            "duration": "1h 21min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003171?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "14:10"
                 ]
               }
             ]
@@ -1621,7 +1502,6 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "16:10",
                   "19:20",
                   "22:30"
                 ]
@@ -1906,6 +1786,494 @@
             ]
           }
         ],
+        "2026-12-10": [
+          {
+            "title": "Coquito: La Película",
+            "genre": "Drama",
+            "duration": "1h 25min",
+            "rating": "APT",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003128?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "14:35",
+                  "16:40"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Ebenezer Los Fantasmas de la Navidad",
+            "genre": "Drama",
+            "duration": "1h 56min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003070?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "15:40",
+                  "18:10"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "El Conjuro de la Novia",
+            "genre": "Terror",
+            "duration": "1h 35min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003121?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "21:40"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "FORREST GUMP [1994]",
+            "genre": "Re-Estrenos",
+            "duration": "2h 22min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003166?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, SUBTITULADA",
+                "language": "SUBTITULADA",
+                "times": [
+                  "16:00"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Godzilla Minus Zero Minus Color",
+            "genre": "Acción",
+            "duration": "2h 15min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003198?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "20:40"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Hechizo: Bienvenidos a Hexe",
+            "genre": "Animación",
+            "duration": "1h 49min",
+            "rating": "APT",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002982?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "15:20",
+                  "17:40"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "La Nueva Focker",
+            "genre": "Comedia",
+            "duration": "1h 46min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003079?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "14:50",
+                  "17:10",
+                  "19:30",
+                  "21:50"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "La Posesión de la Bruja",
+            "genre": "Terror",
+            "duration": "1h 49min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003146?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "19:00",
+                  "21:30"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
+            "genre": "Acción",
+            "duration": "2h 38min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002922?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "14:40",
+                  "15:40",
+                  "17:50",
+                  "18:50",
+                  "21:00",
+                  "22:00"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Noche Sin Paz 2",
+            "genre": "Acción",
+            "duration": "1h 51min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003071?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "14:30",
+                  "16:50",
+                  "19:10"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Olaya",
+            "genre": "Drama",
+            "duration": "1h 44min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003100?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "20:00",
+                  "22:20"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Shaun el Cordero: El Monstruo de Mossy Bottom",
+            "genre": "Animación",
+            "duration": "1h 21min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003171?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "14:00"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Spider man Un nuevo nuevo dia",
+            "genre": "Acción",
+            "duration": "2h 35min",
+            "rating": "APT",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003188?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "16:10",
+                  "19:20",
+                  "22:30"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Yo Soy Rocky",
+            "genre": "Drama",
+            "duration": "2h 8min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003143?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "18:40",
+                  "21:20"
+                ]
+              }
+            ]
+          }
+        ],
+        "2026-12-11": [
+          {
+            "title": "Coquito: La Película",
+            "genre": "Drama",
+            "duration": "1h 25min",
+            "rating": "APT",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003128?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "14:35",
+                  "16:40"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Ebenezer Los Fantasmas de la Navidad",
+            "genre": "Drama",
+            "duration": "1h 56min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003070?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "15:40",
+                  "18:10"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "El Conjuro de la Novia",
+            "genre": "Terror",
+            "duration": "1h 35min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003121?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "21:40"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "FORREST GUMP [1994]",
+            "genre": "Re-Estrenos",
+            "duration": "2h 22min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003166?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, SUBTITULADA",
+                "language": "SUBTITULADA",
+                "times": [
+                  "16:00"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Godzilla Minus Zero Minus Color",
+            "genre": "Acción",
+            "duration": "2h 15min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003198?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "20:40"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Hechizo: Bienvenidos a Hexe",
+            "genre": "Animación",
+            "duration": "1h 49min",
+            "rating": "APT",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002982?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "15:20",
+                  "17:40"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "La Nueva Focker",
+            "genre": "Comedia",
+            "duration": "1h 46min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003079?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "14:50",
+                  "17:10",
+                  "19:30",
+                  "21:50"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "La Posesión de la Bruja",
+            "genre": "Terror",
+            "duration": "1h 49min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003146?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "19:00",
+                  "21:30"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
+            "genre": "Acción",
+            "duration": "2h 38min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002922?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "14:40",
+                  "15:40",
+                  "17:50",
+                  "18:50",
+                  "21:00",
+                  "22:00"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Noche Sin Paz 2",
+            "genre": "Acción",
+            "duration": "1h 51min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003071?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "14:30",
+                  "16:50",
+                  "19:10"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Olaya",
+            "genre": "Drama",
+            "duration": "1h 44min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003100?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "20:00",
+                  "22:20"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Shaun el Cordero: El Monstruo de Mossy Bottom",
+            "genre": "Animación",
+            "duration": "1h 21min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003171?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "14:00"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Spider man Un nuevo nuevo dia",
+            "genre": "Acción",
+            "duration": "2h 35min",
+            "rating": "APT",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003188?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "16:10",
+                  "19:20",
+                  "22:30"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Yo Soy Rocky",
+            "genre": "Drama",
+            "duration": "2h 8min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003143?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "18:40",
+                  "21:20"
+                ]
+              }
+            ]
+          }
+        ],
         "2026-12-12": [
           {
             "title": "Duna Parte Uno [2021]",
@@ -1967,120 +2335,6 @@
               }
             ]
           }
-        ],
-        "2026-12-16": [
-          {
-            "title": "Avengers: Doomsday",
-            "genre": "Acción",
-            "duration": "2h 30min",
-            "rating": "APT",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002984?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "00:00",
-                  "11:30",
-                  "11:45",
-                  "13:30",
-                  "14:00",
-                  "14:50",
-                  "15:05",
-                  "16:50",
-                  "17:20",
-                  "18:10",
-                  "18:25",
-                  "20:10",
-                  "20:40",
-                  "21:30",
-                  "21:45"
-                ]
-              },
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "00:00",
-                  "12:30",
-                  "15:50",
-                  "19:10",
-                  "22:30"
-                ]
-              },
-              {
-                "label": "3D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "00:00",
-                  "12:00",
-                  "15:20",
-                  "18:40",
-                  "22:00"
-                ]
-              },
-              {
-                "label": "3D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "00:00",
-                  "13:00",
-                  "16:20",
-                  "19:40"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Avengers: Doomsday Infinity Vision",
-            "genre": "Acción",
-            "duration": "2h 31min",
-            "rating": "APT",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003137?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "3D, IV, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "00:00",
-                  "21:00"
-                ]
-              },
-              {
-                "label": "3D, IV, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "11:00",
-                  "14:20",
-                  "17:40"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Duna Parte Tres",
-            "genre": "Fantasía",
-            "duration": "2h 30min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003090?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "14:40",
-                  "18:00"
-                ]
-              },
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "21:20"
-                ]
-              }
-            ]
-          }
         ]
       }
     },
@@ -2090,150 +2344,6 @@
       "name": "CP San Borja (La Rambla)",
       "url": "https://www.cineplanet.com.pe/cines/san-borja",
       "dates": {
-        "2026-12-07": [
-          {
-            "title": "FORREST GUMP [1994]",
-            "genre": "Re-Estrenos",
-            "duration": "2h 22min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003166?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "21:30"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "La Gran Sangre: Ojo x Ojo",
-            "genre": "Acción",
-            "duration": "2h 6min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003061?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "21:50"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "La Nueva Focker",
-            "genre": "Comedia",
-            "duration": "1h 46min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003079?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, PRIME, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "21:00"
-                ]
-              },
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "22:40"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-            "genre": "Acción",
-            "duration": "2h 38min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002922?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "20:40"
-                ]
-              },
-              {
-                "label": "2D, PRIME, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "22:00"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Olaya",
-            "genre": "Drama",
-            "duration": "1h 44min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003100?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "22:10"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Puedes Verlo Todo",
-            "genre": "Documental",
-            "duration": "2h 55min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003185?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "20:50"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Spider man Un nuevo nuevo dia",
-            "genre": "Acción",
-            "duration": "2h 35min",
-            "rating": "APT",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003188?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "22:30"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Yo Soy Rocky",
-            "genre": "Drama",
-            "duration": "2h 8min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003143?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "22:20"
-                ]
-              }
-            ]
-          }
-        ],
         "2026-12-08": [
           {
             "title": "Ebenezer Los Fantasmas de la Navidad",
@@ -2278,7 +2388,6 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "14:10",
                   "15:00",
                   "17:20"
                 ]
@@ -2334,21 +2443,20 @@
             "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002922?referenceScheme=HeadOffice&allowPlaceHolder=true",
             "groups": [
               {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "14:20",
-                  "16:00",
-                  "17:30",
-                  "19:10",
-                  "20:40"
-                ]
-              },
-              {
                 "label": "2D, PRIME, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
                   "15:00"
+                ]
+              },
+              {
+                "label": "2D, REGULAR, SUBTITULADA",
+                "language": "SUBTITULADA",
+                "times": [
+                  "16:00",
+                  "17:30",
+                  "19:10",
+                  "20:40"
                 ]
               },
               {
@@ -2405,18 +2513,17 @@
             "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003185?referenceScheme=HeadOffice&allowPlaceHolder=true",
             "groups": [
               {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "14:30",
-                  "20:50"
-                ]
-              },
-              {
                 "label": "2D, PRIME, SUBTITULADA",
                 "language": "SUBTITULADA",
                 "times": [
                   "17:00"
+                ]
+              },
+              {
+                "label": "2D, REGULAR, SUBTITULADA",
+                "language": "SUBTITULADA",
+                "times": [
+                  "20:50"
                 ]
               }
             ]
@@ -2447,13 +2554,6 @@
             "rating": "+14",
             "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003143?referenceScheme=HeadOffice&allowPlaceHolder=true",
             "groups": [
-              {
-                "label": "2D, PRIME, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "14:00"
-                ]
-              },
               {
                 "label": "2D, REGULAR, SUBTITULADA",
                 "language": "SUBTITULADA",
@@ -2871,6 +2971,112 @@
               }
             ]
           }
+        ],
+        "2026-12-17": [
+          {
+            "title": "Avengers: Doomsday",
+            "genre": "Acción",
+            "duration": "2h 30min",
+            "rating": "APT",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002984?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, PRIME, SUBTITULADA",
+                "language": "SUBTITULADA",
+                "times": [
+                  "11:20",
+                  "14:00",
+                  "15:00",
+                  "18:00",
+                  "19:00",
+                  "21:40",
+                  "22:40"
+                ]
+              },
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "11:30",
+                  "14:50",
+                  "18:10",
+                  "21:30"
+                ]
+              },
+              {
+                "label": "3D, REGULAR, SUBTITULADA",
+                "language": "SUBTITULADA",
+                "times": [
+                  "12:00",
+                  "15:20",
+                  "18:40",
+                  "20:00",
+                  "22:00"
+                ]
+              },
+              {
+                "label": "2D, REGULAR, SUBTITULADA",
+                "language": "SUBTITULADA",
+                "times": [
+                  "12:30",
+                  "13:00",
+                  "13:50",
+                  "15:50",
+                  "16:20",
+                  "17:10",
+                  "19:10",
+                  "19:40",
+                  "20:30",
+                  "22:30"
+                ]
+              },
+              {
+                "label": "3D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "13:20",
+                  "16:40"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Avengers: Doomsday Infinity Vision",
+            "genre": "Acción",
+            "duration": "2h 31min",
+            "rating": "APT",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003137?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, IV, REGULAR, SUBTITULADA",
+                "language": "SUBTITULADA",
+                "times": [
+                  "11:00",
+                  "14:20",
+                  "17:40",
+                  "21:00"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Duna Parte Tres",
+            "genre": "Fantasía",
+            "duration": "2h 30min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003090?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, SUBTITULADA",
+                "language": "SUBTITULADA",
+                "times": [
+                  "14:30",
+                  "17:50",
+                  "21:10"
+                ]
+              }
+            ]
+          }
         ]
       }
     },
@@ -2892,7 +3098,6 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "14:40",
                   "16:50"
                 ]
               }
@@ -2909,7 +3114,6 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "15:00",
                   "17:20"
                 ]
               }
@@ -2928,22 +3132,6 @@
                 "times": [
                   "19:10",
                   "21:30"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "La Gran Sangre: Ojo x Ojo",
-            "genre": "Acción",
-            "duration": "2h 6min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003061?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "15:10"
                 ]
               }
             ]
@@ -2977,7 +3165,6 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "15:30",
                   "17:50",
                   "18:40",
                   "21:00",
@@ -2997,7 +3184,6 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "14:50",
                   "17:15",
                   "22:00"
                 ]
@@ -3015,25 +3201,8 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "16:00",
                   "19:40",
                   "21:40"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Shaun el Cordero: El Monstruo de Mossy Bottom",
-            "genre": "Animación",
-            "duration": "1h 21min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003171?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "14:30"
                 ]
               }
             ]
@@ -3049,7 +3218,6 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "16:10",
                   "18:30",
                   "19:20",
                   "22:30"
@@ -3569,57 +3737,7 @@
       "name": "CP Brasil",
       "url": "https://www.cineplanet.com.pe/cines/brasil",
       "dates": {
-        "2026-12-07": [
-          {
-            "title": "La Caja del Demonio",
-            "genre": "Terror",
-            "duration": "1h 45min",
-            "rating": "+18",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003142?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "22:30"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Spider man Un nuevo nuevo dia",
-            "genre": "Acción",
-            "duration": "2h 35min",
-            "rating": "APT",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003188?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "22:20"
-                ]
-              }
-            ]
-          }
-        ],
         "2026-12-08": [
-          {
-            "title": "Coquito: La Película",
-            "genre": "Drama",
-            "duration": "1h 25min",
-            "rating": "APT",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003128?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "14:00"
-                ]
-              }
-            ]
-          },
           {
             "title": "Ebenezer Los Fantasmas de la Navidad",
             "genre": "Drama",
@@ -3631,7 +3749,6 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "14:20",
                   "16:50",
                   "19:20"
                 ]
@@ -3681,7 +3798,6 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "14:30",
                   "17:10",
                   "19:50",
                   "22:30"
@@ -3700,7 +3816,6 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "15:00",
                   "17:20",
                   "19:40",
                   "22:00"
@@ -3719,44 +3834,10 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "15:00",
-                  "15:50",
                   "18:10",
                   "19:00",
                   "21:20",
                   "22:10"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Noche Sin Paz 2",
-            "genre": "Acción",
-            "duration": "1h 51min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003071?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "15:30"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Olaya",
-            "genre": "Drama",
-            "duration": "1h 44min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003100?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "14:30"
                 ]
               }
             ]
@@ -3772,7 +3853,6 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "16:00",
                   "19:10",
                   "20:50",
                   "22:20"
@@ -3995,6 +4075,400 @@
             ]
           }
         ],
+        "2026-12-10": [
+          {
+            "title": "Coquito: La Película",
+            "genre": "Drama",
+            "duration": "1h 25min",
+            "rating": "APT",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003128?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "14:20"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Ebenezer Los Fantasmas de la Navidad",
+            "genre": "Drama",
+            "duration": "1h 56min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003070?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "14:30",
+                  "19:30"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "El Conjuro de la Novia",
+            "genre": "Terror",
+            "duration": "1h 35min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003121?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "21:40",
+                  "22:30"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "El Ángel Guardián",
+            "genre": "Acción",
+            "duration": "1h 30min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003175?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "16:20",
+                  "18:20",
+                  "20:20"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "La Gran Sangre: Ojo x Ojo",
+            "genre": "Acción",
+            "duration": "2h 6min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003061?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "14:00",
+                  "16:10",
+                  "19:00"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "La Nueva Focker",
+            "genre": "Comedia",
+            "duration": "1h 46min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003079?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "14:40",
+                  "17:10",
+                  "22:10"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
+            "genre": "Acción",
+            "duration": "2h 38min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002922?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "14:10",
+                  "17:20",
+                  "20:30",
+                  "21:20"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Noche Sin Paz 2",
+            "genre": "Acción",
+            "duration": "1h 51min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003071?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "19:20"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Olaya",
+            "genre": "Drama",
+            "duration": "1h 44min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003100?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "17:00",
+                  "21:50"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Spider man Un nuevo nuevo dia",
+            "genre": "Acción",
+            "duration": "2h 35min",
+            "rating": "APT",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003188?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "15:00",
+                  "16:00",
+                  "18:10",
+                  "19:10",
+                  "22:00"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Yo Soy Rocky",
+            "genre": "Drama",
+            "duration": "2h 8min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003143?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "16:40",
+                  "19:20",
+                  "22:20"
+                ]
+              }
+            ]
+          }
+        ],
+        "2026-12-11": [
+          {
+            "title": "Ebenezer Los Fantasmas de la Navidad",
+            "genre": "Drama",
+            "duration": "1h 56min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003070?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "14:50",
+                  "17:30",
+                  "20:00",
+                  "22:30"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "El Conjuro de la Novia",
+            "genre": "Terror",
+            "duration": "1h 35min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003121?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "20:20",
+                  "22:30"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "El Ángel Guardián",
+            "genre": "Acción",
+            "duration": "1h 30min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003175?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "14:10",
+                  "16:10",
+                  "18:10",
+                  "20:10"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Hechizo: Bienvenidos a Hexe",
+            "genre": "Animación",
+            "duration": "1h 49min",
+            "rating": "APT",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002982?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, SUBTITULADA",
+                "language": "SUBTITULADA",
+                "times": [
+                  "15:00"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "La Gran Sangre: Ojo x Ojo",
+            "genre": "Acción",
+            "duration": "2h 6min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003061?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "19:40",
+                  "22:20"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "La Nueva Focker",
+            "genre": "Comedia",
+            "duration": "1h 46min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003079?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "14:15",
+                  "16:40",
+                  "19:00",
+                  "21:20"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
+            "genre": "Acción",
+            "duration": "2h 38min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002922?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "14:40",
+                  "18:00",
+                  "21:10",
+                  "22:10"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Noche Sin Paz 2",
+            "genre": "Acción",
+            "duration": "1h 51min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003071?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "17:20"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Olaya",
+            "genre": "Drama",
+            "duration": "1h 44min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003100?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "14:20"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Spider man Un nuevo nuevo dia",
+            "genre": "Acción",
+            "duration": "2h 35min",
+            "rating": "APT",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003188?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "14:00",
+                  "15:10",
+                  "17:10",
+                  "18:20",
+                  "21:30"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Yo Soy Rocky",
+            "genre": "Drama",
+            "duration": "2h 8min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003143?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "16:40",
+                  "19:20",
+                  "22:00"
+                ]
+              }
+            ]
+          }
+        ],
         "2026-12-15": [
           {
             "title": "Duna Parte Tres",
@@ -4075,7 +4549,6 @@
                 "language": "DOBLADA",
                 "times": [
                   "14:40",
-                  "18:00",
                   "21:20"
                 ]
               }
@@ -4083,72 +4556,6 @@
           }
         ],
         "2026-12-17": [
-          {
-            "title": "Avengers: Doomsday",
-            "genre": "Acción",
-            "duration": "2h 30min",
-            "rating": "APT",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002984?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "3D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "11:00",
-                  "12:00",
-                  "13:00",
-                  "14:20",
-                  "15:20",
-                  "16:20",
-                  "17:40",
-                  "18:40",
-                  "19:40",
-                  "21:00",
-                  "22:00"
-                ]
-              },
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "11:30",
-                  "12:30",
-                  "13:30",
-                  "14:00",
-                  "14:50",
-                  "15:50",
-                  "16:50",
-                  "17:20",
-                  "18:10",
-                  "19:10",
-                  "20:10",
-                  "20:40",
-                  "21:30",
-                  "22:30"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Duna Parte Tres",
-            "genre": "Fantasía",
-            "duration": "2h 30min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003090?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "14:40",
-                  "18:00",
-                  "21:20"
-                ]
-              }
-            ]
-          }
-        ],
-        "2026-12-18": [
           {
             "title": "Avengers: Doomsday",
             "genre": "Acción",
