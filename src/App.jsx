@@ -1,10 +1,20 @@
 import { useState } from 'react';
-import { Coins, Dices, Hash, SlidersHorizontal, Type, Volume2, VolumeX } from 'lucide-react';
+import {
+  Coins,
+  Dices,
+  Film,
+  Hash,
+  SlidersHorizontal,
+  Type,
+  Volume2,
+  VolumeX,
+} from 'lucide-react';
 import NumberWheel from './components/NumberWheel';
 import LetterWheel from './components/LetterWheel';
 import CustomWheel from './components/CustomWheel';
 import DiceRoller from './components/DiceRoller';
 import CoinFlip from './components/CoinFlip';
+import CinemaTab from './components/CinemaTab';
 
 const TABS = [
   { id: 'numbers', label: 'Números', icon: Hash },
@@ -12,6 +22,7 @@ const TABS = [
   { id: 'custom', label: 'Custom', icon: SlidersHorizontal },
   { id: 'dice', label: 'Dados', icon: Dices },
   { id: 'coin', label: 'Moneda', icon: Coins },
+  { id: 'cinema', label: 'Cine', icon: Film },
 ];
 
 export default function App() {
@@ -32,7 +43,7 @@ export default function App() {
               <h1 className="font-extrabold text-base leading-none tracking-tight">
                 Solagee Games
               </h1>
-              <p className="text-[11px] text-slate-400">Ruletas • Dados • Moneda</p>
+              <p className="text-[11px] text-slate-400">Ruletas • Dados • Moneda • Cine</p>
             </div>
           </div>
 
@@ -58,14 +69,15 @@ export default function App() {
           {activeTab === 'custom' && <CustomWheel soundEnabled={soundEnabled} />}
           {activeTab === 'dice' && <DiceRoller soundEnabled={soundEnabled} />}
           {activeTab === 'coin' && <CoinFlip soundEnabled={soundEnabled} />}
+          {activeTab === 'cinema' && <CinemaTab />}
         </main>
 
         {/* Barra de navegación inferior fija */}
         <nav
-          className="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[440px] z-30 border-t border-slate-800/90 bg-slate-950/92 backdrop-blur-lg px-1.5 pt-1.5 pb-[max(0.5rem,env(safe-area-inset-bottom))]"
+          className="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[440px] z-30 border-t border-slate-800/90 bg-slate-950/92 backdrop-blur-lg px-1 pt-1.5 pb-[max(0.5rem,env(safe-area-inset-bottom))]"
           aria-label="Navegación principal"
         >
-          <div className="grid grid-cols-5 gap-1">
+          <div className="grid grid-cols-6 gap-0.5">
             {TABS.map((tab) => {
               const Icon = tab.icon;
               const active = activeTab === tab.id;
@@ -74,13 +86,13 @@ export default function App() {
                   key={tab.id}
                   type="button"
                   onClick={() => setActiveTab(tab.id)}
-                  className={`flex flex-col items-center justify-center gap-1 py-2 px-1 rounded-xl transition active:scale-95 cursor-pointer ${
+                  className={`flex flex-col items-center justify-center gap-1 py-2 px-0.5 rounded-xl transition active:scale-95 cursor-pointer ${
                     active
                       ? 'text-indigo-400 bg-indigo-500/12'
                       : 'text-slate-400 hover:text-slate-200'
                   }`}
                 >
-                  <Icon className={`w-5 h-5 ${active ? 'stroke-[2.4]' : ''}`} />
+                  <Icon className={`w-4 h-4 ${active ? 'stroke-[2.4]' : ''}`} />
                   <span className="text-[10px] font-bold leading-none">{tab.label}</span>
                 </button>
               );
