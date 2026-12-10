@@ -44,7 +44,6 @@ export default function CustomWheel({ soundEnabled }) {
     const raw = inputValue.trim();
     if (!raw) return;
 
-    // Permite agregar uno o varios separados por coma
     const newEntries = raw
       .split(',')
       .map((s) => s.trim())
@@ -90,18 +89,18 @@ export default function CustomWheel({ soundEnabled }) {
   return (
     <div className="space-y-4">
       {/* Resultado */}
-      <div className="rounded-2xl bg-slate-900/90 border border-slate-800 px-4 py-3 flex items-center justify-between gap-3">
+      <div className="rounded-2xl bg-white dark:bg-[#1A1C21] border border-[#E5E2D9] dark:border-[#2A2D35] px-4 py-3 flex items-center justify-between gap-3 shadow-2xs">
         <div className="min-w-0">
-          <p className="text-[11px] uppercase tracking-wider text-slate-400">
+          <p className="text-[11px] font-bold uppercase tracking-wider text-zinc-500 dark:text-zinc-400">
             Opción elegida
           </p>
-          <p className="text-xs text-slate-500 mt-0.5">
+          <p className="text-xs text-zinc-400 dark:text-zinc-500 mt-0.5">
             {availableItems.length} opciones activas
           </p>
         </div>
         <div
           key={lastResult ?? 'empty'}
-          className="text-2xl font-black text-pink-400 animate-pop-in truncate max-w-[60%] text-right"
+          className="text-2xl font-extrabold text-blue-600 dark:text-blue-400 animate-pop-in truncate max-w-[60%] text-right"
         >
           {lastResult ?? '—'}
         </div>
@@ -112,6 +111,7 @@ export default function CustomWheel({ soundEnabled }) {
         items={availableItems}
         onResult={handleResult}
         soundEnabled={soundEnabled}
+        accentColor="blue"
         emptyMessage={
           items.length === 0
             ? 'Agrega opciones abajo para girar tu ruleta.'
@@ -120,9 +120,9 @@ export default function CustomWheel({ soundEnabled }) {
       />
 
       {/* Agregar opciones */}
-      <div className="rounded-2xl bg-slate-900/90 border border-slate-800 p-4 space-y-3.5">
+      <div className="rounded-2xl bg-white dark:bg-[#1A1C21] border border-[#E5E2D9] dark:border-[#2A2D35] p-4 space-y-3.5 shadow-2xs">
         <div className="flex items-center justify-between">
-          <h3 className="font-bold text-sm text-slate-200">Tus opciones</h3>
+          <h3 className="font-bold text-sm text-zinc-800 dark:text-zinc-100">Tus opciones</h3>
           <div className="flex items-center gap-3">
             <button
               type="button"
@@ -131,7 +131,7 @@ export default function CustomWheel({ soundEnabled }) {
                 setUsedItems([]);
                 setLastResult(null);
               }}
-              className="inline-flex items-center gap-1 text-xs text-amber-300 font-semibold cursor-pointer"
+              className="inline-flex items-center gap-1 text-xs text-amber-600 dark:text-amber-400 font-bold cursor-pointer"
             >
               <Sparkles className="w-3.5 h-3.5" />
               Ejemplo
@@ -140,7 +140,7 @@ export default function CustomWheel({ soundEnabled }) {
               <button
                 type="button"
                 onClick={handleClearAll}
-                className="inline-flex items-center gap-1 text-xs text-rose-400 font-semibold cursor-pointer"
+                className="inline-flex items-center gap-1 text-xs text-rose-600 dark:text-rose-400 font-bold cursor-pointer"
               >
                 <Trash2 className="w-3.5 h-3.5" />
                 Vaciar
@@ -155,11 +155,11 @@ export default function CustomWheel({ soundEnabled }) {
             value={inputValue}
             onChange={(e) => setInputValue(e.target.value)}
             placeholder="Escribe una opción (o varias con coma)..."
-            className="flex-1 rounded-xl bg-slate-950 border border-slate-700 px-3 py-2.5 text-sm text-slate-100 placeholder:text-slate-500 focus:outline-none focus:border-pink-500"
+            className="flex-1 rounded-xl bg-[#F7F5F0] dark:bg-[#111215] border border-[#DFDCD2] dark:border-[#2A2D35] px-3 py-2.5 text-sm text-zinc-900 dark:text-zinc-100 placeholder:text-zinc-400 dark:placeholder:text-zinc-500 focus:outline-none focus:border-blue-500"
           />
           <button
             type="submit"
-            className="px-4 rounded-xl bg-pink-500 active:scale-95 text-white font-bold flex items-center justify-center cursor-pointer"
+            className="px-4 rounded-xl bg-blue-600 hover:bg-blue-500 active:scale-95 text-white font-bold flex items-center justify-center cursor-pointer"
             aria-label="Agregar opción"
           >
             <Plus className="w-5 h-5" />
@@ -176,15 +176,15 @@ export default function CustomWheel({ soundEnabled }) {
                   key={item}
                   className={`inline-flex items-center gap-1.5 pl-3 pr-1.5 py-1.5 rounded-xl text-xs font-semibold border ${
                     isUsed
-                      ? 'bg-slate-950 text-slate-500 border-slate-800 line-through'
-                      : 'bg-slate-800 text-slate-100 border-slate-700'
+                      ? 'bg-[#F7F5F0] dark:bg-[#111215] text-zinc-400 dark:text-zinc-600 border-[#E5E2D9] dark:border-[#23262E] line-through'
+                      : 'bg-[#F7F5F0] dark:bg-[#111215] text-zinc-800 dark:text-zinc-100 border-[#DFDCD2] dark:border-[#2A2D35]'
                   }`}
                 >
                   <span className="max-w-[150px] truncate">{item}</span>
                   <button
                     type="button"
                     onClick={() => handleRemove(item)}
-                    className="p-0.5 rounded-md hover:bg-slate-700 text-slate-400 hover:text-rose-400 cursor-pointer"
+                    className="p-0.5 rounded-md hover:bg-zinc-200 dark:hover:bg-zinc-800 text-zinc-400 hover:text-rose-500 cursor-pointer"
                     aria-label={`Eliminar ${item}`}
                   >
                     <X className="w-3.5 h-3.5" />
@@ -196,7 +196,9 @@ export default function CustomWheel({ soundEnabled }) {
         )}
 
         <label className="flex items-center justify-between gap-3 pt-1 cursor-pointer">
-          <span className="text-sm text-slate-300">No repetir hasta reiniciar</span>
+          <span className="text-sm font-medium text-zinc-700 dark:text-zinc-300">
+            No repetir hasta reiniciar
+          </span>
           <input
             type="checkbox"
             checked={noRepeat}
@@ -204,16 +206,16 @@ export default function CustomWheel({ soundEnabled }) {
               setNoRepeat(e.target.checked);
               setUsedItems([]);
             }}
-            className="w-5 h-5 accent-pink-500 cursor-pointer"
+            className="w-5 h-5 accent-blue-600 cursor-pointer"
           />
         </label>
 
         {noRepeat && usedItems.length > 0 && (
-          <div className="flex justify-end pt-1 border-t border-slate-800">
+          <div className="flex justify-end pt-1 border-t border-[#E5E2D9] dark:border-[#23262E]">
             <button
               type="button"
               onClick={handleResetSpin}
-              className="inline-flex items-center gap-1.5 text-xs text-pink-400 font-semibold cursor-pointer"
+              className="inline-flex items-center gap-1.5 text-xs text-blue-600 dark:text-blue-400 font-bold cursor-pointer"
             >
               <RotateCcw className="w-3.5 h-3.5" />
               Reiniciar disponibles

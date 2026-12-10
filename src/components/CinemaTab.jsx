@@ -1,6 +1,7 @@
-import { useEffect, useMemo, useState } from 'react';
-import { Clock, ExternalLink, Film, MapPin, RefreshCw } from 'lucide-react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
+import { Clock, ExternalLink, Film, MapPin, RefreshCw, Search, X } from 'lucide-react';
 
+const THEATER_STORAGE_KEY = 'solagee_cinema_theater';
 const WEEKDAYS = ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'];
 const MONTHS = ['Ene.', 'Feb.', 'Mar.', 'Abr.', 'May.', 'Jun.', 'Jul.', 'Ago.', 'Sep.', 'Oct.', 'Nov.', 'Dic.'];
 
@@ -14,14 +15,22 @@ function formatDayCard(dateStr) {
   };
 }
 
+function getLimaNowInfo() {
+  const limaNow = new Date(Date.now() - 5 * 60 * 60 * 1000);
+  return {
+    dateStr: limaNow.toISOString().slice(0, 10),
+    timeStr: limaNow.toISOString().slice(11, 16),
+  };
+}
+
 function getLangBadgeStyle(language) {
   if (language === 'DOBLADA' || language === 'ESPAÑOL') {
-    return 'bg-emerald-500/15 text-emerald-300 border-emerald-500/35';
+    return 'bg-emerald-500/12 text-emerald-700 dark:text-emerald-300 border-emerald-500/30';
   }
   if (language === 'SUBTITULADA') {
-    return 'bg-sky-500/15 text-sky-300 border-sky-500/35';
+    return 'bg-sky-500/12 text-sky-700 dark:text-sky-300 border-sky-500/30';
   }
-  return 'bg-slate-800 text-slate-300 border-slate-700';
+  return 'bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 border-zinc-300 dark:border-zinc-700';
 }
 
 export default function CinemaTab() {
@@ -29,59 +38,93 @@ export default function CinemaTab() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
 
-  const [selectedTheaterId, setSelectedTheaterId] = useState('cp-alcazar');
+  const [selectedTheaterId, setSelectedTheaterId] = useState(() => {
+    try {
+      return localStorage.getItem(THEATER_STORAGE_KEY) || 'cp-alcazar';
+    } catch {
+      return 'cp-alcazar';
+    }
+  });
   const [selectedDate, setSelectedDate] = useState('');
   const [langFilter, setLangFilter] = useState('all'); // 'all' | 'es' | 'sub'
+  const [searchQuery, setSearchQuery] = useState('');
 
-  const loadCartelera = async () => {
+  const loadCartelera = useCallback(async (forceFresh = false) => {
     setLoading(true);
     setError(null);
     try {
-      const res = await fetch(`./cartelera.json?t=${Date.now()}`);
+      const url = forceFresh ? `./cartelera.json?t=${Date.now()}` : './cartelera.json';
+      const res = await fetch(url);
       if (!res.ok) throw new Error('No se pudo cargar cartelera.json');
       const json = await res.json();
       setData(json);
-      const firstTheater = json.theaters?.[0];
-      if (firstTheater) {
-        const currentExists = json.theaters.some((t) => t.id === selectedTheaterId);
-        const targetTheater = currentExists
-          ? json.theaters.find((t) => t.id === selectedTheaterId)
-          : firstTheater;
-        if (!currentExists) setSelectedTheaterId(firstTheater.id);
-        const dates = Object.keys(targetTheater.dates || {});
-        if (dates.length > 0) setSelectedDate(dates[0]);
-      }
     } catch (err) {
       setError(err.message);
     } finally {
       setLoading(false);
     }
-  };
-
-  useEffect(() => {
-    loadCartelera();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  const theaters = data?.theaters || [];
-  const activeTheater = theaters.find((t) => t.id === selectedTheaterId) || theaters[0];
-  const availableDates = useMemo(
-    () => Object.keys(activeTheater?.dates || {}).sort(),
-    [activeTheater]
-  );
+  useEffect(() => {
+    let cancelled = false;
+    fetch('./cartelera.json')
+      .then((res) => {
+        if (!res.ok) throw new Error('No se pudo cargar cartelera.json');
+        return res.json();
+      })
+      .then((json) => {
+        if (!cancelled) {
+          setData(json);
+          setError(null);
+        }
+      })
+      .catch((err) => {
+        if (!cancelled) setError(err.message);
+      })
+      .finally(() => {
+        if (!cancelled) setLoading(false);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  const theaters = useMemo(() => data?.theaters || [], [data]);
+
+  const activeTheater = useMemo(() => {
+    if (theaters.length === 0) return null;
+    return theaters.find((t) => t.id === selectedTheaterId) || theaters[0];
+  }, [theaters, selectedTheaterId]);
 
   useEffect(() => {
-    if (availableDates.length > 0 && !availableDates.includes(selectedDate)) {
-      setSelectedDate(availableDates[0]);
+    if (activeTheater?.id) {
+      try {
+        localStorage.setItem(THEATER_STORAGE_KEY, activeTheater.id);
+      } catch {}
     }
+  }, [activeTheater]);
+
+  const limaNow = useMemo(() => getLimaNowInfo(), []);
+
+  const availableDates = useMemo(() => {
+    const allDates = Object.keys(activeTheater?.dates || {}).sort();
+    const upcoming = allDates.filter((d) => d >= limaNow.dateStr);
+    return upcoming.length > 0 ? upcoming : allDates;
+  }, [activeTheater, limaNow.dateStr]);
+
+  const activeDate = useMemo(() => {
+    if (availableDates.length === 0) return '';
+    return availableDates.includes(selectedDate) ? selectedDate : availableDates[0];
   }, [availableDates, selectedDate]);
 
   const moviesForDay = useMemo(() => {
-    const raw = activeTheater?.dates?.[selectedDate] || [];
-    if (langFilter === 'all') return raw;
+    const raw = activeTheater?.dates?.[activeDate] || [];
+    const q = searchQuery.trim().toLowerCase();
 
     return raw
+      .filter((movie) => !q || movie.title.toLowerCase().includes(q))
       .map((movie) => {
+        if (langFilter === 'all') return movie;
         const filteredGroups = movie.groups.filter((g) => {
           if (langFilter === 'es') return g.language === 'DOBLADA' || g.language === 'ESPAÑOL';
           if (langFilter === 'sub') return g.language === 'SUBTITULADA';
@@ -90,7 +133,7 @@ export default function CinemaTab() {
         return { ...movie, groups: filteredGroups };
       })
       .filter((m) => m.groups.length > 0);
-  }, [activeTheater, selectedDate, langFilter]);
+  }, [activeTheater, activeDate, langFilter, searchQuery]);
 
   const updatedLabel = useMemo(() => {
     if (!data?.updatedAt) return '';
@@ -106,23 +149,25 @@ export default function CinemaTab() {
     }
   }, [data]);
 
-  if (loading) {
+  if (loading && !data) {
     return (
-      <div className="rounded-2xl bg-slate-900/80 border border-slate-800 p-8 text-center space-y-3">
-        <RefreshCw className="w-7 h-7 text-indigo-400 animate-spin mx-auto" />
-        <p className="text-sm text-slate-300">Cargando cartelera de cines...</p>
+      <div className="rounded-2xl bg-white dark:bg-[#1A1C21] border border-[#E5E2D9] dark:border-[#2A2D35] p-8 text-center space-y-3">
+        <RefreshCw className="w-7 h-7 text-[#EB4A36] animate-spin mx-auto" />
+        <p className="text-sm text-zinc-600 dark:text-zinc-300">Cargando cartelera de cines...</p>
       </div>
     );
   }
 
   if (error || !activeTheater) {
     return (
-      <div className="rounded-2xl bg-slate-900/80 border border-slate-800 p-6 text-center space-y-3">
-        <p className="text-sm text-rose-400">{error || 'Sin datos de cartelera'}</p>
+      <div className="rounded-2xl bg-white dark:bg-[#1A1C21] border border-[#E5E2D9] dark:border-[#2A2D35] p-6 text-center space-y-3">
+        <p className="text-sm text-rose-600 dark:text-rose-400">
+          {error || 'Sin datos de cartelera'}
+        </p>
         <button
           type="button"
-          onClick={loadCartelera}
-          className="px-4 py-2 rounded-xl bg-indigo-500 text-white text-xs font-bold cursor-pointer"
+          onClick={() => loadCartelera(true)}
+          className="px-4 py-2 rounded-xl bg-[#EB4A36] text-white text-xs font-bold cursor-pointer"
         >
           Reintentar
         </button>
@@ -130,18 +175,26 @@ export default function CinemaTab() {
     );
   }
 
+  const isViewingToday = activeDate === limaNow.dateStr;
+
   return (
     <div className="space-y-4">
       {/* Selector de sede */}
       <div className="space-y-2">
         <div className="flex items-center justify-between px-0.5">
-          <span className="text-xs font-bold text-slate-300 inline-flex items-center gap-1.5">
-            <MapPin className="w-3.5 h-3.5 text-rose-400" />
+          <span className="text-xs font-bold text-zinc-700 dark:text-zinc-300 inline-flex items-center gap-1.5">
+            <MapPin className="w-3.5 h-3.5 text-[#EB4A36]" />
             Elige tu cine
           </span>
-          {updatedLabel && (
-            <span className="text-[10px] text-slate-500">Act: {updatedLabel}</span>
-          )}
+          <button
+            type="button"
+            onClick={() => loadCartelera(true)}
+            className="inline-flex items-center gap-1 text-[11px] text-zinc-500 dark:text-zinc-400 hover:text-zinc-800 dark:hover:text-zinc-200 cursor-pointer"
+            title="Refrescar datos"
+          >
+            <RefreshCw className={`w-3 h-3 ${loading ? 'animate-spin' : ''}`} />
+            {updatedLabel ? `Act: ${updatedLabel}` : 'Actualizar'}
+          </button>
         </div>
 
         <div className="flex gap-2 overflow-x-auto pb-1 no-scrollbar">
@@ -156,14 +209,18 @@ export default function CinemaTab() {
                 className={`shrink-0 px-3 py-2 rounded-xl border text-left transition active:scale-95 cursor-pointer ${
                   active
                     ? isCinemark
-                      ? 'bg-rose-500/20 border-rose-500 text-white shadow-md shadow-rose-500/15'
-                      : 'bg-sky-500/20 border-sky-400 text-white shadow-md shadow-sky-500/15'
-                    : 'bg-slate-900/90 border-slate-800 text-slate-300'
+                      ? 'bg-[#EB4A36] border-[#EB4A36] text-white shadow-sm'
+                      : 'bg-blue-600 border-blue-600 text-white shadow-sm'
+                    : 'bg-white dark:bg-[#1A1C21] border-[#E5E2D9] dark:border-[#2A2D35] text-zinc-700 dark:text-zinc-300'
                 }`}
               >
                 <span
                   className={`block text-[9px] font-extrabold uppercase tracking-wider ${
-                    isCinemark ? 'text-rose-400' : 'text-sky-400'
+                    active
+                      ? 'text-white/85'
+                      : isCinemark
+                      ? 'text-[#EB4A36]'
+                      : 'text-blue-600 dark:text-blue-400'
                   }`}
                 >
                   {t.chain}
@@ -178,23 +235,27 @@ export default function CinemaTab() {
       </div>
 
       {/* Selector de días estilo tarjeta como la captura */}
-      <div className="flex gap-2 overflow-x-auto pb-1">
+      <div className="flex gap-2 overflow-x-auto pb-1 no-scrollbar">
         {availableDates.map((dateStr) => {
           const { weekday, day, month } = formatDayCard(dateStr);
-          const active = dateStr === selectedDate;
+          const active = dateStr === activeDate;
           return (
             <button
               key={dateStr}
               type="button"
               onClick={() => setSelectedDate(dateStr)}
-              className={`shrink-0 w-[72px] py-2 px-1 rounded-xl border text-center transition active:scale-95 cursor-pointer ${
+              className={`shrink-0 w-[70px] py-2 px-1 rounded-xl border text-center transition active:scale-95 cursor-pointer ${
                 active
-                  ? 'bg-rose-500/12 border-rose-500 text-rose-400 shadow-sm'
-                  : 'bg-slate-900/90 border-slate-800 text-slate-300'
+                  ? 'bg-white dark:bg-[#1A1C21] border-2 border-[#EB4A36] text-[#EB4A36] shadow-xs'
+                  : 'bg-white dark:bg-[#1A1C21] border-[#E5E2D9] dark:border-[#2A2D35] text-zinc-600 dark:text-zinc-400'
               }`}
             >
-              <span className="block text-[10px] font-semibold truncate">{weekday}</span>
-              <span className={`block text-xl font-black leading-tight ${active ? 'text-rose-400' : 'text-white'}`}>
+              <span className="block text-[10px] font-bold truncate">{weekday}</span>
+              <span
+                className={`block font-mono text-xl font-bold leading-tight ${
+                  active ? 'text-[#EB4A36]' : 'text-zinc-900 dark:text-white'
+                }`}
+              >
                 {day}
               </span>
               <span className="block text-[10px] opacity-80">{month}</span>
@@ -203,54 +264,77 @@ export default function CinemaTab() {
         })}
       </div>
 
-      {/* Filtro rápido de idioma */}
-      <div className="grid grid-cols-3 gap-1.5 bg-slate-900/80 p-1 rounded-xl border border-slate-800">
-        {[
-          { id: 'all', label: 'Todas' },
-          { id: 'es', label: 'Doblada / Esp' },
-          { id: 'sub', label: 'Subtitulada' },
-        ].map((f) => (
-          <button
-            key={f.id}
-            type="button"
-            onClick={() => setLangFilter(f.id)}
-            className={`py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${
-              langFilter === f.id
-                ? 'bg-indigo-500 text-white'
-                : 'text-slate-400 hover:text-slate-200'
-            }`}
-          >
-            {f.label}
-          </button>
-        ))}
+      {/* Buscador + Filtro de idioma */}
+      <div className="space-y-2">
+        <div className="relative">
+          <Search className="w-4 h-4 text-zinc-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
+          <input
+            type="text"
+            value={searchQuery}
+            onChange={(e) => setSearchQuery(e.target.value)}
+            placeholder="Buscar película..."
+            className="w-full rounded-xl bg-white dark:bg-[#1A1C21] border border-[#E5E2D9] dark:border-[#2A2D35] pl-9 pr-8 py-2 text-xs text-zinc-900 dark:text-zinc-100 placeholder:text-zinc-400 focus:outline-none focus:border-[#EB4A36]"
+          />
+          {searchQuery && (
+            <button
+              type="button"
+              onClick={() => setSearchQuery('')}
+              className="absolute right-2.5 top-1/2 -translate-y-1/2 text-zinc-400 hover:text-zinc-600 cursor-pointer"
+              aria-label="Limpiar búsqueda"
+            >
+              <X className="w-3.5 h-3.5" />
+            </button>
+          )}
+        </div>
+
+        <div className="grid grid-cols-3 gap-1.5 bg-white dark:bg-[#1A1C21] p-1 rounded-xl border border-[#E5E2D9] dark:border-[#2A2D35]">
+          {[
+            { id: 'all', label: 'Todas' },
+            { id: 'es', label: 'Doblada / Esp' },
+            { id: 'sub', label: 'Subtitulada' },
+          ].map((f) => (
+            <button
+              key={f.id}
+              type="button"
+              onClick={() => setLangFilter(f.id)}
+              className={`py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${
+                langFilter === f.id
+                  ? 'bg-zinc-900 text-white dark:bg-white dark:text-zinc-900'
+                  : 'text-zinc-500 dark:text-zinc-400 hover:text-zinc-800 dark:hover:text-zinc-200'
+              }`}
+            >
+              {f.label}
+            </button>
+          ))}
+        </div>
       </div>
 
       {/* Lista de películas */}
       {moviesForDay.length === 0 ? (
-        <div className="rounded-2xl bg-slate-900/80 border border-slate-800 p-6 text-center space-y-2">
-          <Film className="w-7 h-7 text-slate-500 mx-auto" />
-          <p className="text-sm text-slate-400">
+        <div className="rounded-2xl bg-white dark:bg-[#1A1C21] border border-[#E5E2D9] dark:border-[#2A2D35] p-6 text-center space-y-2">
+          <Film className="w-7 h-7 text-zinc-400 mx-auto" />
+          <p className="text-sm text-zinc-500 dark:text-zinc-400">
             No hay funciones con ese filtro para este día.
           </p>
         </div>
       ) : (
-        <div className="space-y-4">
+        <div className="space-y-3.5">
           {moviesForDay.map((movie, idx) => (
             <article
               key={`${movie.title}-${idx}`}
-              className="rounded-2xl bg-slate-900/85 border border-slate-800/90 p-3 flex gap-3.5"
+              className="rounded-2xl bg-white dark:bg-[#1A1C21] border border-[#E5E2D9] dark:border-[#2A2D35] p-3 flex gap-3.5 shadow-2xs"
             >
               {/* Póster */}
-              <div className="w-24 shrink-0">
+              <div className="w-[88px] shrink-0">
                 {movie.poster ? (
                   <img
                     src={movie.poster}
                     alt={movie.title}
                     loading="lazy"
-                    className="w-24 h-36 object-cover rounded-xl bg-slate-800 border border-slate-800"
+                    className="w-[88px] h-[132px] object-cover rounded-xl bg-zinc-200 dark:bg-zinc-800 border border-[#E5E2D9] dark:border-[#2A2D35]"
                   />
                 ) : (
-                  <div className="w-24 h-36 rounded-xl bg-slate-800 flex items-center justify-center text-slate-500">
+                  <div className="w-[88px] h-[132px] rounded-xl bg-zinc-100 dark:bg-zinc-800 flex items-center justify-center text-zinc-400">
                     <Film className="w-7 h-7" />
                   </div>
                 )}
@@ -259,15 +343,15 @@ export default function CinemaTab() {
               {/* Detalle y horarios */}
               <div className="flex-1 min-w-0 space-y-2.5">
                 <div>
-                  <h3 className="font-extrabold text-sm text-white leading-snug">
+                  <h3 className="font-extrabold text-[14px] text-zinc-900 dark:text-white leading-snug">
                     {movie.title}
                   </h3>
-                  <p className="text-[11px] text-slate-400 mt-0.5 flex flex-wrap items-center gap-x-1.5">
+                  <p className="text-[11px] text-zinc-500 dark:text-zinc-400 mt-0.5 flex flex-wrap items-center gap-x-1.5">
                     {movie.genre && <span>{movie.genre}</span>}
                     {movie.genre && movie.duration && <span>•</span>}
                     {movie.duration && (
-                      <span className="inline-flex items-center gap-0.5 text-amber-300 font-semibold">
-                        <Clock className="w-3 h-3" />
+                      <span className="inline-flex items-center gap-0.5 text-zinc-800 dark:text-zinc-200 font-bold">
+                        <Clock className="w-3 h-3 text-[#EB4A36]" />
                         {movie.duration}
                       </span>
                     )}
@@ -284,24 +368,29 @@ export default function CinemaTab() {
                 <div className="space-y-2.5">
                   {movie.groups.map((group) => (
                     <div key={group.label} className="space-y-1.5">
-                      <div className="flex flex-wrap items-center gap-1.5">
-                        <span
-                          className={`inline-block px-2 py-0.5 rounded-md text-[10px] font-extrabold tracking-wide border ${getLangBadgeStyle(
-                            group.language
-                          )}`}
-                        >
-                          {group.label}
-                        </span>
-                      </div>
+                      <span
+                        className={`inline-block px-2 py-0.5 rounded-md text-[10px] font-extrabold tracking-wide border ${getLangBadgeStyle(
+                          group.language
+                        )}`}
+                      >
+                        {group.label}
+                      </span>
                       <div className="flex flex-wrap gap-1.5">
-                        {group.times.map((time) => (
-                          <span
-                            key={time}
-                            className="px-2.5 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs font-bold text-slate-100"
-                          >
-                            {time}
-                          </span>
-                        ))}
+                        {group.times.map((time) => {
+                          const isPast = isViewingToday && time < limaNow.timeStr;
+                          return (
+                            <span
+                              key={time}
+                              className={`px-2.5 py-1 rounded-lg font-mono text-xs font-bold border ${
+                                isPast
+                                  ? 'bg-[#F7F5F0] dark:bg-[#111215] border-[#E5E2D9] dark:border-[#23262E] text-zinc-400 dark:text-zinc-600 line-through'
+                                  : 'bg-[#F7F5F0] dark:bg-[#111215] border-[#D5D1C7] dark:border-[#323640] text-zinc-900 dark:text-zinc-100'
+                              }`}
+                            >
+                              {time}
+                            </span>
+                          );
+                        })}
                       </div>
                     </div>
                   ))}
@@ -317,7 +406,7 @@ export default function CinemaTab() {
         href={activeTheater.url}
         target="_blank"
         rel="noopener noreferrer"
-        className="w-full py-3 rounded-2xl bg-slate-900 border border-slate-800 text-xs font-bold text-indigo-300 flex items-center justify-center gap-2 active:scale-[0.98] transition"
+        className="w-full py-3 rounded-2xl bg-white dark:bg-[#1A1C21] border border-[#E5E2D9] dark:border-[#2A2D35] text-xs font-bold text-[#EB4A36] flex items-center justify-center gap-2 active:scale-[0.98] transition shadow-2xs"
       >
         <ExternalLink className="w-4 h-4" />
         Abrir {activeTheater.name} oficial (comprar entradas)
