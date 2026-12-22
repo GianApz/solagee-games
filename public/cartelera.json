@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T20:03:10.535Z",
+  "updatedAt": "2026-12-22T17:50:47.113Z",
   "theaters": [
     {
       "id": "cm-angamos",
@@ -7,88 +7,6 @@
       "name": "Cinemark Angamos",
       "url": "https://www.cinemark-peru.com/cartelera/cinemark-mallplaza-angamos",
       "dates": {
-        "2026-12-21": [
-          {
-            "title": "AVENGERS: DOOMSDAY",
-            "genre": "",
-            "duration": "2h 30min",
-            "rating": "APT",
-            "poster": "https://cdn.cinemark-peru.com/content/posters/HO00010172.jpg",
-            "groups": [
-              {
-                "label": "3D, XD, DBOX, IV, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "15:30",
-                  "19:00",
-                  "22:30"
-                ]
-              },
-              {
-                "label": "2D, DBOX, IV, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "16:00",
-                  "19:30",
-                  "23:00"
-                ]
-              },
-              {
-                "label": "2D, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "16:30",
-                  "17:30",
-                  "20:00",
-                  "21:00",
-                  "23:10"
-                ]
-              },
-              {
-                "label": "3D, IV, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "17:00",
-                  "20:30"
-                ]
-              },
-              {
-                "label": "2D, IV, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "18:00",
-                  "21:30"
-                ]
-              },
-              {
-                "label": "3D, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "18:30",
-                  "22:00"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "DUNA: PARTE TRES",
-            "genre": "",
-            "duration": "2h 30min",
-            "rating": "M14",
-            "poster": "https://cdn.cinemark-peru.com/content/posters/HO00009597.jpg",
-            "groups": [
-              {
-                "label": "2D, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "16:20",
-                  "19:40",
-                  "22:50"
-                ]
-              }
-            ]
-          }
-        ],
         "2026-12-22": [
           {
             "title": "AVENGERS: DOOMSDAY",
@@ -97,26 +15,6 @@
             "rating": "APT",
             "poster": "https://cdn.cinemark-peru.com/content/posters/HO00010172.jpg",
             "groups": [
-              {
-                "label": "3D, XD, DBOX, IV, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "12:00",
-                  "15:30",
-                  "19:00",
-                  "22:30"
-                ]
-              },
-              {
-                "label": "2D, DBOX, IV, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "12:30",
-                  "16:00",
-                  "19:30",
-                  "23:00"
-                ]
-              },
               {
                 "label": "2D, DOBLADA",
                 "language": "DOBLADA",
@@ -155,6 +53,24 @@
                   "15:00",
                   "18:30",
                   "22:00"
+                ]
+              },
+              {
+                "label": "3D, XD, DBOX, IV, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "15:30",
+                  "19:00",
+                  "22:30"
+                ]
+              },
+              {
+                "label": "2D, DBOX, IV, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "16:00",
+                  "19:30",
+                  "23:00"
                 ]
               }
             ]
@@ -346,127 +262,6 @@
       "name": "CP Alcázar",
       "url": "https://www.cineplanet.com.pe/cines/alcazar",
       "dates": {
-        "2026-12-21": [
-          {
-            "title": "Avengers: Doomsday",
-            "genre": "Acción",
-            "duration": "2h 30min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002984?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "14:20",
-                  "15:50",
-                  "16:20",
-                  "17:00",
-                  "17:40",
-                  "19:10",
-                  "19:40",
-                  "20:20",
-                  "21:00",
-                  "22:30"
-                ]
-              },
-              {
-                "label": "3D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "14:50",
-                  "15:20",
-                  "18:10",
-                  "18:40",
-                  "21:30",
-                  "22:00"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Duna Parte Tres",
-            "genre": "Acción",
-            "duration": "2h 30min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003090?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "14:40",
-                  "18:00",
-                  "21:20"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Hechizo: Bienvenidos a Hexe",
-            "genre": "Animación",
-            "duration": "1h 49min",
-            "rating": "APT",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002982?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "14:30"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "La Nueva Focker",
-            "genre": "Comedia",
-            "duration": "1h 46min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003079?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "15:00"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-            "genre": "Acción",
-            "duration": "2h 38min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002922?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "17:30"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Puedes Verlo Todo",
-            "genre": "Documental",
-            "duration": "2h 55min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003185?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "20:50"
-                ]
-              }
-            ]
-          }
-        ],
         "2026-12-22": [
           {
             "title": "Avengers: Doomsday",
@@ -601,10 +396,22 @@
             "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002984?referenceScheme=HeadOffice&allowPlaceHolder=true",
             "groups": [
               {
+                "label": "3D, REGULAR, SUBTITULADA",
+                "language": "SUBTITULADA",
+                "times": [
+                  "12:00",
+                  "14:50",
+                  "15:20",
+                  "18:10",
+                  "18:40",
+                  "21:30",
+                  "22:00"
+                ]
+              },
+              {
                 "label": "2D, REGULAR, SUBTITULADA",
                 "language": "SUBTITULADA",
                 "times": [
-                  "11:00",
                   "12:30",
                   "13:00",
                   "13:40",
@@ -618,20 +425,6 @@
                   "20:20",
                   "21:00",
                   "22:30"
-                ]
-              },
-              {
-                "label": "3D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "11:30",
-                  "12:00",
-                  "14:50",
-                  "15:20",
-                  "18:10",
-                  "18:40",
-                  "21:30",
-                  "22:00"
                 ]
               }
             ]
@@ -746,145 +539,6 @@
       "name": "CP Primavera",
       "url": "https://www.cineplanet.com.pe/cines/primavera",
       "dates": {
-        "2026-12-21": [
-          {
-            "title": "Avengers: Doomsday",
-            "genre": "Acción",
-            "duration": "2h 30min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002984?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "14:50",
-                  "15:05",
-                  "16:50",
-                  "17:20",
-                  "18:10",
-                  "18:25",
-                  "20:10",
-                  "20:40",
-                  "21:30",
-                  "21:45"
-                ]
-              },
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "15:50",
-                  "19:10",
-                  "22:30"
-                ]
-              },
-              {
-                "label": "3D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "16:20",
-                  "19:40"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Avengers: Doomsday Infinity Vision",
-            "genre": "Acción",
-            "duration": "2h 31min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003137?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "3D, IV, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "17:40"
-                ]
-              },
-              {
-                "label": "3D, IV, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "21:00"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Duna Parte Tres",
-            "genre": "Acción",
-            "duration": "2h 30min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003090?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "14:40",
-                  "18:00"
-                ]
-              },
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "21:20"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "La Nueva Focker",
-            "genre": "Comedia",
-            "duration": "1h 46min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003079?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "19:30"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-            "genre": "Acción",
-            "duration": "2h 38min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002922?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "22:00"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Yo Soy Rocky",
-            "genre": "Drama",
-            "duration": "2h 8min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003143?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "16:40"
-                ]
-              }
-            ]
-          }
-        ],
         "2026-12-22": [
           {
             "title": "Avengers: Doomsday",
@@ -1262,136 +916,6 @@
       "name": "CP San Borja (La Rambla)",
       "url": "https://www.cineplanet.com.pe/cines/san-borja",
       "dates": {
-        "2026-12-21": [
-          {
-            "title": "Avengers: Doomsday",
-            "genre": "Acción",
-            "duration": "2h 30min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002984?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "13:00",
-                  "15:50",
-                  "16:20",
-                  "19:10",
-                  "19:40",
-                  "22:30"
-                ]
-              },
-              {
-                "label": "3D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "13:20",
-                  "16:40"
-                ]
-              },
-              {
-                "label": "2D, PRIME, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "14:00",
-                  "15:00",
-                  "18:00",
-                  "19:00",
-                  "21:40",
-                  "22:40"
-                ]
-              },
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "14:50",
-                  "18:10",
-                  "21:30"
-                ]
-              },
-              {
-                "label": "3D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "15:20",
-                  "18:40",
-                  "20:00",
-                  "22:00"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Avengers: Doomsday Infinity Vision",
-            "genre": "Acción",
-            "duration": "2h 31min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003137?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, IV, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "14:20",
-                  "17:40",
-                  "21:00"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Duna Parte Tres",
-            "genre": "Acción",
-            "duration": "2h 30min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003090?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "14:30",
-                  "17:50",
-                  "21:10"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Hechizo: Bienvenidos a Hexe",
-            "genre": "Animación",
-            "duration": "1h 49min",
-            "rating": "APT",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002982?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "14:00"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-            "genre": "Acción",
-            "duration": "2h 38min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002922?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "16:30"
-                ]
-              }
-            ]
-          }
-        ],
         "2026-12-22": [
           {
             "title": "Avengers: Doomsday",
@@ -1744,107 +1268,6 @@
       "name": "CP Risso",
       "url": "https://www.cineplanet.com.pe/cines/risso",
       "dates": {
-        "2026-12-21": [
-          {
-            "title": "Avengers: Doomsday",
-            "genre": "Acción",
-            "duration": "2h 30min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002984?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "14:50",
-                  "15:20",
-                  "16:50",
-                  "17:20",
-                  "17:40",
-                  "18:10",
-                  "18:40",
-                  "20:10",
-                  "20:40",
-                  "21:00"
-                ]
-              },
-              {
-                "label": "3D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "15:50",
-                  "19:10"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Duna Parte Tres",
-            "genre": "Acción",
-            "duration": "2h 30min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003090?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "15:10",
-                  "18:20",
-                  "21:40"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "El Ángel Guardián",
-            "genre": "Acción",
-            "duration": "1h 30min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003175?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "18:30"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "La Nueva Focker",
-            "genre": "Comedia",
-            "duration": "1h 46min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003079?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "16:10"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-            "genre": "Acción",
-            "duration": "2h 38min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002922?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "20:30"
-                ]
-              }
-            ]
-          }
-        ],
         "2026-12-22": [
           {
             "title": "Avengers: Doomsday",
@@ -1857,7 +1280,6 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "11:30",
                   "12:00",
                   "13:30",
                   "14:00",
@@ -1984,8 +1406,6 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "11:00",
-                  "11:30",
                   "12:00",
                   "13:30",
                   "14:00",
@@ -2126,110 +1546,6 @@
       "name": "CP Brasil",
       "url": "https://www.cineplanet.com.pe/cines/brasil",
       "dates": {
-        "2026-12-21": [
-          {
-            "title": "Avengers: Doomsday",
-            "genre": "Acción",
-            "duration": "2h 30min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002984?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "3D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "14:20",
-                  "15:20",
-                  "16:20",
-                  "17:40",
-                  "18:40",
-                  "19:40",
-                  "21:00",
-                  "22:00"
-                ]
-              },
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "15:50",
-                  "16:50",
-                  "17:20",
-                  "19:10",
-                  "20:10",
-                  "20:40",
-                  "22:30"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Duna Parte Tres",
-            "genre": "Acción",
-            "duration": "2h 30min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003090?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "14:40",
-                  "18:00",
-                  "21:20"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Ebenezer Los Fantasmas de la Navidad",
-            "genre": "Drama",
-            "duration": "1h 56min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003070?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "18:30"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "La Nueva Focker",
-            "genre": "Comedia",
-            "duration": "1h 46min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003079?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "16:00"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-            "genre": "Acción",
-            "duration": "2h 38min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002922?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "21:10"
-                ]
-              }
-            ]
-          }
-        ],
         "2026-12-22": [
           {
             "title": "Avengers: Doomsday",
@@ -2368,7 +1684,6 @@
                 "label": "3D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "11:00",
                   "12:00",
                   "13:00",
                   "14:20",
