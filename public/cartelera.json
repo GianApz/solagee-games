@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T21:20:42.133Z",
+  "updatedAt": "2026-12-29T18:30:49.263Z",
   "theaters": [
     {
       "id": "cm-angamos",
@@ -7,127 +7,14 @@
       "name": "Cinemark Angamos",
       "url": "https://www.cinemark-peru.com/cartelera/cinemark-mallplaza-angamos",
       "dates": {
-        "2026-12-28": [
-          {
-            "title": "AVENGERS: DOOMSDAY",
-            "genre": "",
-            "duration": "2h 30min",
-            "rating": "APT",
-            "poster": "https://cdn.cinemark-peru.com/content/posters/HO00010172.jpg",
-            "groups": [
-              {
-                "label": "3D, IV, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "16:40",
-                  "20:00"
-                ]
-              },
-              {
-                "label": "2D, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "17:00",
-                  "17:30",
-                  "18:00",
-                  "20:50",
-                  "21:20"
-                ]
-              },
-              {
-                "label": "2D, DBOX, IV, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "18:30",
-                  "21:50"
-                ]
-              },
-              {
-                "label": "3D, XD, DBOX, IV, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "19:00",
-                  "22:20"
-                ]
-              },
-              {
-                "label": "2D, IV, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "19:30",
-                  "22:50"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "DUNA: PARTE TRES",
-            "genre": "",
-            "duration": "2h 30min",
-            "rating": "M14",
-            "poster": "https://cdn.cinemark-peru.com/content/posters/HO00009597.jpg",
-            "groups": [
-              {
-                "label": "2D, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "19:10",
-                  "22:30"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "PUEDES VERLO TODO",
-            "genre": "",
-            "duration": "2h 54min",
-            "rating": "M14",
-            "poster": "https://cdn.cinemark-peru.com/content/posters/HO00010158.jpg",
-            "groups": [
-              {
-                "label": "2D, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "20:20"
-                ]
-              }
-            ]
-          }
-        ],
         "2026-12-29": [
           {
-            "title": "BTS WORLD TOUR ARIRANG IN JAKARTA",
-            "genre": "",
-            "duration": "3h 15min",
-            "rating": "M14",
-            "poster": "https://cdn.cinemark-peru.com/content/posters/HO00010046.jpg",
-            "groups": [
-              {
-                "label": "2D, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "12:00"
-                ]
-              }
-            ]
-          },
-          {
             "title": "AVENGERS: DOOMSDAY",
             "genre": "",
             "duration": "2h 30min",
             "rating": "APT",
             "poster": "https://cdn.cinemark-peru.com/content/posters/HO00010172.jpg",
             "groups": [
-              {
-                "label": "3D, XD, DBOX, IV, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "12:20",
-                  "15:40",
-                  "19:00",
-                  "22:20"
-                ]
-              },
               {
                 "label": "2D, DOBLADA",
                 "language": "DOBLADA",
@@ -148,6 +35,15 @@
                   "15:10",
                   "18:30",
                   "21:50"
+                ]
+              },
+              {
+                "label": "3D, XD, DBOX, IV, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "15:40",
+                  "19:00",
+                  "22:20"
                 ]
               },
               {
@@ -180,7 +76,6 @@
                 "label": "2D, SUBTITULADA",
                 "language": "SUBTITULADA",
                 "times": [
-                  "12:30",
                   "15:50",
                   "19:10",
                   "22:30"
@@ -400,139 +295,6 @@
       "name": "CP Alcázar",
       "url": "https://www.cineplanet.com.pe/cines/alcazar",
       "dates": {
-        "2026-12-28": [
-          {
-            "title": "Avengers: Doomsday",
-            "genre": "Acción",
-            "duration": "2h 30min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002984?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "15:30",
-                  "16:10",
-                  "17:20",
-                  "18:40",
-                  "19:20",
-                  "20:30",
-                  "21:50",
-                  "22:30"
-                ]
-              },
-              {
-                "label": "3D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "18:10",
-                  "21:20"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "COBARDE",
-            "genre": "Drama",
-            "duration": "2h 7min",
-            "rating": "+14 DNI",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003169?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "19:00"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Duna Parte Tres",
-            "genre": "Acción",
-            "duration": "2h 30min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003090?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "18:10",
-                  "21:10",
-                  "22:10"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Hechizo: Bienvenidos a Hexe",
-            "genre": "Animación",
-            "duration": "1h 49min",
-            "rating": "APT",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002982?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "17:10",
-                  "19:40"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "La Nueva Focker",
-            "genre": "Comedia",
-            "duration": "1h 46min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003079?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "16:40"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-            "genre": "Acción",
-            "duration": "2h 38min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002922?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "21:40"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Puedes Verlo Todo",
-            "genre": "Documental",
-            "duration": "2h 55min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003185?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "18:00",
-                  "21:30"
-                ]
-              }
-            ]
-          }
-        ],
         "2026-12-29": [
           {
             "title": "Avengers: Doomsday",
@@ -555,22 +317,6 @@
                   "20:30",
                   "21:20",
                   "21:50"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
-            "genre": "Concierto",
-            "duration": "3h 15min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003156?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "12:00"
                 ]
               }
             ]
@@ -817,16 +563,8 @@
               }
             ]
           }
-        ]
-      }
-    },
-    {
-      "id": "cp-primavera",
-      "chain": "Cineplanet",
-      "name": "CP Primavera",
-      "url": "https://www.cineplanet.com.pe/cines/primavera",
-      "dates": {
-        "2026-12-28": [
+        ],
+        "2026-12-31": [
           {
             "title": "Avengers: Doomsday",
             "genre": "Acción",
@@ -835,55 +573,28 @@
             "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002984?referenceScheme=HeadOffice&allowPlaceHolder=true",
             "groups": [
               {
-                "label": "3D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "16:10",
-                  "19:20",
-                  "22:30"
-                ]
-              },
-              {
                 "label": "2D, REGULAR, SUBTITULADA",
                 "language": "SUBTITULADA",
                 "times": [
-                  "17:10",
-                  "20:20"
-                ]
-              },
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "17:40",
-                  "18:40",
-                  "19:00",
-                  "20:50",
-                  "21:50",
-                  "22:10"
+                  "14:00",
+                  "17:10"
                 ]
               }
             ]
           },
           {
-            "title": "Avengers: Doomsday Infinity Vision",
-            "genre": "Acción",
-            "duration": "2h 31min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003137?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "title": "COBARDE",
+            "genre": "Drama",
+            "duration": "2h 7min",
+            "rating": "+14 DNI",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003169?referenceScheme=HeadOffice&allowPlaceHolder=true",
             "groups": [
               {
-                "label": "3D, IV, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "18:10"
-                ]
-              },
-              {
-                "label": "3D, IV, REGULAR, SUBTITULADA",
+                "label": "2D, REGULAR, SUBTITULADA",
                 "language": "SUBTITULADA",
                 "times": [
-                  "21:20"
+                  "14:10",
+                  "16:00"
                 ]
               }
             ]
@@ -896,67 +607,40 @@
             "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003090?referenceScheme=HeadOffice&allowPlaceHolder=true",
             "groups": [
               {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
+                "label": "2D, REGULAR, SUBTITULADA",
+                "language": "SUBTITULADA",
                 "times": [
-                  "18:00",
-                  "21:00",
-                  "22:00"
+                  "15:20",
+                  "16:50"
                 ]
               }
             ]
           },
           {
-            "title": "Hechizo: Bienvenidos a Hexe",
-            "genre": "Animación",
-            "duration": "1h 49min",
-            "rating": "APT",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002982?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "17:20",
-                  "19:40"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "La Nueva Focker",
-            "genre": "Comedia",
-            "duration": "1h 46min",
+            "title": "Puedes Verlo Todo",
+            "genre": "Documental",
+            "duration": "2h 55min",
             "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003079?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003185?referenceScheme=HeadOffice&allowPlaceHolder=true",
             "groups": [
               {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
+                "label": "2D, REGULAR, SUBTITULADA",
+                "language": "SUBTITULADA",
                 "times": [
-                  "16:40"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-            "genre": "Acción",
-            "duration": "2h 38min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002922?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "17:50",
-                  "21:10"
+                  "16:30"
                 ]
               }
             ]
           }
-        ],
+        ]
+      }
+    },
+    {
+      "id": "cp-primavera",
+      "chain": "Cineplanet",
+      "name": "CP Primavera",
+      "url": "https://www.cineplanet.com.pe/cines/primavera",
+      "dates": {
         "2026-12-29": [
           {
             "title": "Avengers: Doomsday",
@@ -1017,22 +701,6 @@
                 "language": "SUBTITULADA",
                 "times": [
                   "21:20"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
-            "genre": "Concierto",
-            "duration": "3h 15min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003156?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "12:00"
                 ]
               }
             ]
@@ -1255,7 +923,7 @@
       "name": "CP San Borja (La Rambla)",
       "url": "https://www.cineplanet.com.pe/cines/san-borja",
       "dates": {
-        "2026-12-28": [
+        "2026-12-29": [
           {
             "title": "Avengers: Doomsday",
             "genre": "Acción",
@@ -1269,14 +937,14 @@
                 "times": [
                   "14:00",
                   "14:30",
-                  "16:10",
+                  "15:00",
                   "17:10",
                   "17:40",
-                  "19:20",
+                  "18:10",
                   "20:20",
                   "20:50",
-                  "21:50",
-                  "22:30"
+                  "21:20",
+                  "21:50"
                 ]
               },
               {
@@ -1309,9 +977,9 @@
                 "label": "2D, IV, REGULAR, SUBTITULADA",
                 "language": "SUBTITULADA",
                 "times": [
-                  "15:00",
-                  "18:10",
-                  "21:20"
+                  "16:10",
+                  "19:20",
+                  "22:30"
                 ]
               }
             ]
@@ -1336,8 +1004,8 @@
                 "label": "2D, REGULAR, SUBTITULADA",
                 "language": "SUBTITULADA",
                 "times": [
-                  "16:10",
-                  "19:10",
+                  "16:00",
+                  "19:00",
                   "22:10"
                 ]
               }
@@ -1354,8 +1022,7 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "14:50",
-                  "17:20"
+                  "16:20"
                 ]
               }
             ]
@@ -1371,7 +1038,7 @@
                 "label": "2D, REGULAR, SUBTITULADA",
                 "language": "SUBTITULADA",
                 "times": [
-                  "19:50",
+                  "20:00",
                   "22:20"
                 ]
               }
@@ -1388,27 +1055,9 @@
                 "label": "2D, REGULAR, SUBTITULADA",
                 "language": "SUBTITULADA",
                 "times": [
-                  "14:40",
-                  "18:00",
-                  "21:10"
-                ]
-              }
-            ]
-          }
-        ],
-        "2026-12-29": [
-          {
-            "title": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
-            "genre": "Concierto",
-            "duration": "3h 15min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003156?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "12:00"
+                  "16:50",
+                  "18:40",
+                  "21:50"
                 ]
               }
             ]
@@ -1563,7 +1212,7 @@
       "name": "CP Risso",
       "url": "https://www.cineplanet.com.pe/cines/risso",
       "dates": {
-        "2026-12-28": [
+        "2026-12-29": [
           {
             "title": "Avengers: Doomsday",
             "genre": "Acción",
@@ -1575,24 +1224,29 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "16:00",
-                  "16:30",
-                  "17:30",
+                  "14:30",
+                  "15:00",
+                  "15:30",
+                  "15:40",
+                  "16:10",
                   "17:40",
                   "18:10",
-                  "19:10",
-                  "19:40",
-                  "20:40",
-                  "21:00",
-                  "21:20"
+                  "18:40",
+                  "18:50",
+                  "19:20",
+                  "20:50",
+                  "21:20",
+                  "21:50",
+                  "22:10",
+                  "22:30"
                 ]
               },
               {
                 "label": "3D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "17:00",
-                  "20:10"
+                  "17:10",
+                  "20:20"
                 ]
               }
             ]
@@ -1608,8 +1262,8 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "17:50",
-                  "20:50"
+                  "19:00",
+                  "22:00"
                 ]
               }
             ]
@@ -1625,8 +1279,9 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "16:20",
-                  "18:40"
+                  "15:10",
+                  "17:30",
+                  "19:50"
                 ]
               }
             ]
@@ -1642,25 +1297,8 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "21:10"
-                ]
-              }
-            ]
-          }
-        ],
-        "2026-12-29": [
-          {
-            "title": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
-            "genre": "Concierto",
-            "duration": "3h 15min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003156?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "12:00"
+                  "15:50",
+                  "22:20"
                 ]
               }
             ]
@@ -1758,16 +1396,8 @@
               }
             ]
           }
-        ]
-      }
-    },
-    {
-      "id": "cp-brasil",
-      "chain": "Cineplanet",
-      "name": "CP Brasil",
-      "url": "https://www.cineplanet.com.pe/cines/brasil",
-      "dates": {
-        "2026-12-28": [
+        ],
+        "2026-12-31": [
           {
             "title": "Avengers: Doomsday",
             "genre": "Acción",
@@ -1779,26 +1409,105 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
+                  "14:00",
+                  "15:10",
+                  "16:10",
+                  "17:10"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Duna Parte Tres",
+            "genre": "Acción",
+            "duration": "2h 30min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003090?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "16:50"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Hechizo: Bienvenidos a Hexe",
+            "genre": "Animación",
+            "duration": "1h 49min",
+            "rating": "APT",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002982?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "14:20",
+                  "17:50"
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
+            "genre": "Acción",
+            "duration": "2h 38min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002922?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "14:40"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "cp-brasil",
+      "chain": "Cineplanet",
+      "name": "CP Brasil",
+      "url": "https://www.cineplanet.com.pe/cines/brasil",
+      "dates": {
+        "2026-12-29": [
+          {
+            "title": "Avengers: Doomsday",
+            "genre": "Acción",
+            "duration": "2h 30min",
+            "rating": "+14",
+            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002984?referenceScheme=HeadOffice&allowPlaceHolder=true",
+            "groups": [
+              {
+                "label": "2D, REGULAR, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "15:00",
                   "15:30",
-                  "16:20",
+                  "16:50",
                   "17:40",
                   "18:10",
                   "18:40",
-                  "19:30",
+                  "20:00",
                   "20:50",
                   "21:20",
-                  "21:50",
-                  "22:40"
+                  "21:50"
                 ]
               },
               {
                 "label": "3D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
+                  "16:20",
                   "17:10",
-                  "18:10",
+                  "19:30",
                   "20:20",
-                  "21:20"
+                  "22:40"
                 ]
               }
             ]
@@ -1831,6 +1540,7 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
+                  "14:00",
                   "16:30"
                 ]
               }
@@ -1847,8 +1557,9 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "16:50",
-                  "19:20"
+                  "14:10",
+                  "16:40",
+                  "19:10"
                 ]
               }
             ]
@@ -1864,25 +1575,7 @@
                 "label": "2D, REGULAR, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "22:00"
-                ]
-              }
-            ]
-          }
-        ],
-        "2026-12-29": [
-          {
-            "title": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
-            "genre": "Concierto",
-            "duration": "3h 15min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003156?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "12:00"
+                  "21:40"
                 ]
               }
             ]
@@ -1901,11 +1594,10 @@
                 "language": "DOBLADA",
                 "times": [
                   "14:00",
-                  "15:00",
+                  "16:50",
                   "17:10",
-                  "18:10",
-                  "20:20",
-                  "21:20"
+                  "20:00",
+                  "20:20"
                 ]
               },
               {
@@ -1973,7 +1665,7 @@
                 "language": "DOBLADA",
                 "times": [
                   "14:20",
-                  "16:50",
+                  "17:00",
                   "19:20"
                 ]
               }
