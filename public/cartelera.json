@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:23:29.295Z",
+  "updatedAt": "2027-01-01T18:42:49.071Z",
   "theaters": [
     {
       "id": "cm-angamos",
@@ -7,69 +7,6 @@
       "name": "Cinemark Angamos",
       "url": "https://www.cinemark-peru.com/cartelera/cinemark-mallplaza-angamos",
       "dates": {
-        "2026-12-31": [
-          {
-            "title": "AVENGERS: DOOMSDAY",
-            "genre": "",
-            "duration": "2h 30min",
-            "rating": "APT",
-            "poster": "https://cdn.cinemark-peru.com/content/posters/HO00010172.jpg",
-            "groups": [
-              {
-                "label": "2D, IV, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "13:40"
-                ]
-              },
-              {
-                "label": "2D, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "14:00",
-                  "15:00"
-                ]
-              },
-              {
-                "label": "3D, IV, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "14:30"
-                ]
-              },
-              {
-                "label": "2D, DBOX, IV, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "15:30"
-                ]
-              },
-              {
-                "label": "2D, XD, DBOX, IV, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "16:00"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "DUNA: PARTE TRES",
-            "genre": "",
-            "duration": "2h 30min",
-            "rating": "M14",
-            "poster": "https://cdn.cinemark-peru.com/content/posters/HO00009597.jpg",
-            "groups": [
-              {
-                "label": "2D, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "16:00"
-                ]
-              }
-            ]
-          }
-        ],
         "2027-01-01": [
           {
             "title": "AVENGERS: DOOMSDAY",
@@ -79,10 +16,18 @@
             "poster": "https://cdn.cinemark-peru.com/content/posters/HO00010172.jpg",
             "groups": [
               {
+                "label": "2D, DBOX, IV, DOBLADA",
+                "language": "DOBLADA",
+                "times": [
+                  "14:00",
+                  "17:20",
+                  "20:40"
+                ]
+              },
+              {
                 "label": "2D, XD, DBOX, IV, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "11:50",
                   "15:10",
                   "18:30",
                   "21:50"
@@ -92,22 +37,11 @@
                 "label": "2D, IV, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "12:20",
-                  "13:20",
                   "15:40",
                   "16:40",
                   "19:00",
                   "20:05",
                   "22:20"
-                ]
-              },
-              {
-                "label": "2D, DBOX, IV, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "14:00",
-                  "17:20",
-                  "20:40"
                 ]
               },
               {
@@ -131,8 +65,6 @@
                 "label": "2D, DOBLADA",
                 "language": "DOBLADA",
                 "times": [
-                  "12:30",
-                  "13:30",
                   "14:50",
                   "16:00",
                   "17:10",
@@ -153,7 +85,6 @@
                 "label": "2D, SUBTITULADA",
                 "language": "SUBTITULADA",
                 "times": [
-                  "12:40",
                   "15:30",
                   "18:10",
                   "20:50",
@@ -173,7 +104,6 @@
                 "label": "2D, SUBTITULADA",
                 "language": "SUBTITULADA",
                 "times": [
-                  "13:00",
                   "16:10",
                   "19:20",
                   "22:30"
@@ -190,75 +120,6 @@
       "name": "CP Alcázar",
       "url": "https://www.cineplanet.com.pe/cines/alcazar",
       "dates": {
-        "2026-12-31": [
-          {
-            "title": "Avengers: Doomsday",
-            "genre": "Acción",
-            "duration": "2h 30min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002984?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "14:00",
-                  "17:10"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "COBARDE",
-            "genre": "Drama",
-            "duration": "2h 7min",
-            "rating": "+14 DNI",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003169?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "14:10",
-                  "16:00"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Duna Parte Tres",
-            "genre": "Acción",
-            "duration": "2h 30min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003090?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "15:20",
-                  "16:50"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Puedes Verlo Todo",
-            "genre": "Documental",
-            "duration": "2h 55min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003185?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "16:30"
-                ]
-              }
-            ]
-          }
-        ],
         "2027-01-01": [
           {
             "title": "Angry Birds 3 La Pelicula",
@@ -305,7 +166,7 @@
             "title": "COBARDE",
             "genre": "Drama",
             "duration": "2h 7min",
-            "rating": "+14 DNI",
+            "rating": "+18",
             "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003169?referenceScheme=HeadOffice&allowPlaceHolder=true",
             "groups": [
               {
@@ -453,7 +314,7 @@
             "title": "COBARDE",
             "genre": "Drama",
             "duration": "2h 7min",
-            "rating": "+14 DNI",
+            "rating": "+18",
             "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003169?referenceScheme=HeadOffice&allowPlaceHolder=true",
             "groups": [
               {
@@ -601,7 +462,7 @@
             "title": "COBARDE",
             "genre": "Drama",
             "duration": "2h 7min",
-            "rating": "+14 DNI",
+            "rating": "+18",
             "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003169?referenceScheme=HeadOffice&allowPlaceHolder=true",
             "groups": [
               {
@@ -711,90 +572,6 @@
       "name": "CP Primavera",
       "url": "https://www.cineplanet.com.pe/cines/primavera",
       "dates": {
-        "2026-12-31": [
-          {
-            "title": "Avengers: Doomsday",
-            "genre": "Acción",
-            "duration": "2h 30min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002984?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "16:10"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Avengers: Doomsday Infinity Vision",
-            "genre": "Acción",
-            "duration": "2h 31min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003137?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "3D, IV, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "14:00",
-                  "17:10"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Duna Parte Tres",
-            "genre": "Acción",
-            "duration": "2h 30min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003090?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "16:50"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Hechizo: Bienvenidos a Hexe",
-            "genre": "Animación",
-            "duration": "1h 49min",
-            "rating": "APT",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002982?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "15:20",
-                  "17:50"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-            "genre": "Acción",
-            "duration": "2h 38min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002922?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "15:50"
-                ]
-              }
-            ]
-          }
-        ],
         "2027-01-01": [
           {
             "title": "Angry Birds 3 La Pelicula",
@@ -1475,97 +1252,6 @@
       "name": "CP San Borja (La Rambla)",
       "url": "https://www.cineplanet.com.pe/cines/san-borja",
       "dates": {
-        "2026-12-31": [
-          {
-            "title": "Avengers: Doomsday",
-            "genre": "Acción",
-            "duration": "2h 30min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002984?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "3D, PRIME, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "15:10"
-                ]
-              },
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "16:10"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Avengers: Doomsday Infinity Vision",
-            "genre": "Acción",
-            "duration": "2h 31min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003137?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, IV, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "14:00",
-                  "17:10"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Duna Parte Tres",
-            "genre": "Acción",
-            "duration": "2h 30min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003090?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "15:40",
-                  "16:40"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Hechizo: Bienvenidos a Hexe",
-            "genre": "Animación",
-            "duration": "1h 49min",
-            "rating": "APT",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002982?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "14:20"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-            "genre": "Acción",
-            "duration": "2h 38min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002922?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, SUBTITULADA",
-                "language": "SUBTITULADA",
-                "times": [
-                  "15:20"
-                ]
-              }
-            ]
-          }
-        ],
         "2027-01-01": [
           {
             "title": "Angry Birds 3 La Pelicula",
@@ -1918,76 +1604,6 @@
       "name": "CP Risso",
       "url": "https://www.cineplanet.com.pe/cines/risso",
       "dates": {
-        "2026-12-31": [
-          {
-            "title": "Avengers: Doomsday",
-            "genre": "Acción",
-            "duration": "2h 30min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002984?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "14:00",
-                  "15:10",
-                  "16:10",
-                  "17:10"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Duna Parte Tres",
-            "genre": "Acción",
-            "duration": "2h 30min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003090?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "16:50"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Hechizo: Bienvenidos a Hexe",
-            "genre": "Animación",
-            "duration": "1h 49min",
-            "rating": "APT",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002982?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "14:20",
-                  "17:50"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-            "genre": "Acción",
-            "duration": "2h 38min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002922?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "14:40"
-                ]
-              }
-            ]
-          }
-        ],
         "2027-01-01": [
           {
             "title": "Angry Birds 3 La Pelicula",
@@ -2353,75 +1969,6 @@
       "name": "CP Brasil",
       "url": "https://www.cineplanet.com.pe/cines/brasil",
       "dates": {
-        "2026-12-31": [
-          {
-            "title": "Avengers: Doomsday",
-            "genre": "Acción",
-            "duration": "2h 30min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002984?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "14:40",
-                  "15:40",
-                  "16:40"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Duna Parte Tres",
-            "genre": "Acción",
-            "duration": "2h 30min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003090?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "16:00"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Hechizo: Bienvenidos a Hexe",
-            "genre": "Animación",
-            "duration": "1h 49min",
-            "rating": "APT",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002982?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "14:20",
-                  "17:10"
-                ]
-              }
-            ]
-          },
-          {
-            "title": "Los Juegos Del Hambre: Amanecer En La Cosecha",
-            "genre": "Acción",
-            "duration": "2h 38min",
-            "rating": "+14",
-            "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002922?referenceScheme=HeadOffice&allowPlaceHolder=true",
-            "groups": [
-              {
-                "label": "2D, REGULAR, DOBLADA",
-                "language": "DOBLADA",
-                "times": [
-                  "14:00"
-                ]
-              }
-            ]
-          }
-        ],
         "2027-01-01": [
           {
             "title": "Angry Birds 3 La Pelicula",
